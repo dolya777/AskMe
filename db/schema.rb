@@ -15,7 +15,7 @@ ActiveRecord::Schema[8.1].define(version: 2025_11_02_113148) do
   enable_extension "pg_catalog.plpgsql"
 
   create_table "questions", force: :cascade do |t|
-    t.text "bode"
+    t.text "body"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.integer "user_id"
