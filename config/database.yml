@@ -1,0 +1,20 @@
+development:
+  adapter: postgresql
+  database: ask_me_development
+  username: SuperUs
+  password: 123321
+  host: localhost
+
+test:
+  adapter: postgresql
+  database: ask_me_test
+  username: SuperUs
+  password: 123321
+  host: localhost
+
+production:
+  adapter: postgresql
+  database: ask_me_production
+  username: SuperUs
+  password: 123321
+  host: localhost
